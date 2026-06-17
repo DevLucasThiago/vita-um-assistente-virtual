@@ -1,0 +1,104 @@
+{
+  "agent_name": "Vita",
+  "version": "1.0.0",
+  "topics": {
+    "sono": {
+      "descricao": "Hábitos e dicas para melhorar a qualidade do sono",
+      "dados": [
+        {
+          "id": "sono_01",
+          "pergunta": "Quantas horas de sono um adulto precisa?",
+          "resposta": "Adultos entre 18 e 64 anos precisam de 7 a 9 horas de sono por noite. Idosos acima de 65 anos podem funcionar bem com 7 a 8 horas.",
+          "fonte": "National Sleep Foundation"
+        },
+        {
+          "id": "sono_02",
+          "pergunta": "Como melhorar a qualidade do sono?",
+          "resposta": "Mantenha um horário fixo para dormir e acordar, mesmo nos fins de semana. Evite telas (celular, TV) pelo menos 1 hora antes de dormir. Deixe o quarto escuro, silencioso e fresco (entre 18°C e 21°C). Evite cafeína após as 14h.",
+          "fonte": "Sleep Foundation"
+        },
+        {
+          "id": "sono_03",
+          "pergunta": "O que é higiene do sono?",
+          "resposta": "Higiene do sono é o conjunto de hábitos que preparam seu corpo e mente para uma noite de descanso de qualidade. Inclui rotina de horários, ambiente adequado e evitar estimulantes.",
+          "fonte": "CDC"
+        },
+        {
+          "id": "sono_04",
+          "pergunta": "Por que o sono é importante?",
+          "resposta": "Durante o sono, o corpo repara tecidos, consolida memórias, regula hormônios e fortalece o sistema imunológico. Dormir mal cronicamente aumenta o risco de obesidade, diabetes e doenças cardíacas.",
+          "fonte": "Harvard Medical School"
+        }
+      ]
+    },
+    "hidratacao": {
+      "descricao": "Orientações sobre consumo de água e hidratação",
+      "dados": [
+        {
+          "id": "hidra_01",
+          "pergunta": "Quanto de água devo beber por dia?",
+          "resposta": "A recomendação geral é de 2 a 3 litros por dia para adultos. Uma fórmula prática: 35ml por kg de peso corporal. Exemplo: uma pessoa de 70kg deve beber cerca de 2,45 litros.",
+          "fonte": "OMS"
+        },
+        {
+          "id": "hidra_02",
+          "pergunta": "Como saber se estou desidratado?",
+          "resposta": "Sinais de desidratação incluem: urina escura (amarelo escuro ou âmbar), boca seca, dor de cabeça, cansaço excessivo, tontura e diminuição da urina. Urina clara ou amarelo-palha indica boa hidratação.",
+          "fonte": "Mayo Clinic"
+        },
+        {
+          "id": "hidra_03",
+          "pergunta": "Café e chá contam como hidratação?",
+          "resposta": "Sim, contribuem para a hidratação diária, mas com moderação. A cafeína tem leve efeito diurético. Prefira água como principal fonte de hidratação e limite o café a 3-4 xícaras por dia.",
+          "fonte": "European Food Safety Authority"
+        },
+        {
+          "id": "hidra_04",
+          "pergunta": "Como criar o hábito de beber mais água?",
+          "resposta": "Mantenha uma garrafa de água visível na mesa. Use aplicativos de lembrete. Beba um copo ao acordar. Associe a hidratação a rotinas existentes: antes das refeições, ao escovar os dentes, ao pegar o celular.",
+          "fonte": "Habit stacking - James Clear"
+        }
+      ]
+    },
+    "alimentacao": {
+      "descricao": "Orientações sobre alimentação saudável e equilibrada",
+      "dados": [
+        {
+          "id": "alim_01",
+          "pergunta": "O que é uma alimentação saudável?",
+          "resposta": "Uma alimentação saudável é variada, colorida e equilibrada. Priorize alimentos in natura ou minimamente processados: frutas, legumes, verduras, grãos integrais, proteínas magras e gorduras boas. Reduza ultraprocessados, açúcar e sal.",
+          "fonte": "Guia Alimentar para a População Brasileira (Ministério da Saúde)"
+        },
+        {
+          "id": "alim_02",
+          "pergunta": "Quantas refeições devo fazer por dia?",
+          "resposta": "O padrão recomendado é de 3 refeições principais (café da manhã, almoço e jantar) e 1 a 2 lanches leves. O mais importante é manter regularidade e não pular refeições, especialmente o café da manhã.",
+          "fonte": "ABESO"
+        },
+        {
+          "id": "alim_03",
+          "pergunta": "Como montar um prato saudável?",
+          "resposta": "Use o método do prato saudável: metade do prato com vegetais e saladas, um quarto com proteínas (frango, peixe, ovos, feijão) e um quarto com carboidratos complexos (arroz integral, batata-doce, quinoa). Adicione uma porção de fruta como sobremesa.",
+          "fonte": "Harvard T.H. Chan School of Public Health"
+        },
+        {
+          "id": "alim_04",
+          "pergunta": "Devo evitar carboidratos?",
+          "resposta": "Não é necessário eliminar carboidratos. O importante é escolher fontes de qualidade: prefira integrais (aveia, arroz integral, pão integral) em vez de refinados (pão branco, biscoitos). Os carboidratos são a principal fonte de energia do corpo.",
+          "fonte": "SBEM"
+        },
+        {
+          "id": "alim_05",
+          "pergunta": "Quais alimentos melhoram o humor e energia?",
+          "resposta": "Alimentos ricos em triptofano (banana, aveia, ovos) ajudam na produção de serotonina. Ômega-3 (sardinha, salmão, linhaça) apoia a saúde cerebral. Complexo B (carnes magras, leguminosas) mantém a energia. Evite açúcar refinado que causa picos e quedas de energia.",
+          "fonte": "Harvard Health"
+        }
+      ]
+    }
+  },
+  "respostas_padrao": {
+    "sem_informacao": "Não encontrei informações suficientes sobre isso na minha base de conhecimento. Para orientações específicas, recomendo consultar um médico ou nutricionista.",
+    "fora_de_escopo": "Meu foco é em hábitos de sono, hidratação e alimentação. Para outras questões de saúde, consulte um profissional de saúde.",
+    "aviso_medico": "As informações que compartilho são educativas e baseadas em diretrizes gerais. Não substituem avaliação médica ou nutricional individualizada."
+  }
+}
